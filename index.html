@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NutriBite – Eat Clean, Live Healthy | Premium Healthy Food Delivery</title>
+  <meta
+    name="description"
+    content="NutriBite delivers fresh, delicious, nutritionist-crafted healthy meals, protein bowls, organic salads, smoothies, and diet plans across Pakistan. Eat Clean, Live Healthy!"
+  />
+  <meta
+    name="keywords"
+    content="NutriBite, healthy food delivery, protein bowls, fresh salads, diet meals, vegan food, low calorie meals, healthy breakfast, smoothies, PKR"
+  />
+  <meta name="theme-color" content="#1F7A4C" />
+  <meta property="og:title" content="NutriBite – Eat Clean, Live Healthy!" />
+  <meta
+    property="og:description"
+    content="Fresh, Delicious & Nutritious Meals Made Just for You. Explore 20+ chef-crafted healthy dishes with full calorie and protein info."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts: Fraunces (Editorial Display) + Plus Jakarta Sans (Clean Modern UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Inline SVG Leaf Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231F7A4C'/%3E%3Cpath d='M46 18C30 18 18 28 18 46c18 0 28-12 28-28z' fill='%23F7D454'/%3E%3Cpath d='M22 42c6-6 13-12 20-16' stroke='%231F7A4C' stroke-width='3.5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <!-- Premium Page Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-leaf">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="30" fill="#EBF7F0" stroke="#1F7A4C" stroke-width="2" />
+          <path d="M46 18C30 18 18 28 18 46c18 0 28-12 28-28z" fill="#1F7A4C" />
+          <path d="M22 42c6-6 13-12 20-16" stroke="#FAF8F2" stroke-width="3" stroke-linecap="round" />
+        </svg>
+      </div>
+      <span class="preloader-brand">NutriBite</span>
+      <span class="preloader-tagline">Preparing fresh goodness…</span>
+    </div>
+  </div>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <p class="top-bar-text">
+        <span class="top-pill">FREE DELIVERY</span>
+        On orders over <strong>PKR 2,500</strong> • Use code <strong class="promo-code-chip" id="copyPromoBtn" title="Click to copy promo code">NUTRI10</strong> for 10% off
+      </p>
+      <div class="top-bar-meta">
+        <span>Daily: 7:00 AM – 11:00 PM</span>
+        <span class="dot">•</span>
+        <a href="#contact">100% Farm-Fresh Ingredients</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header & Navigation -->
+  <header id="header" class="header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="NutriBite Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="12" fill="#1F7A4C" />
+            <path d="M29 11C19 11 11 18 11 29c11 0 18-8 18-18z" fill="#F7D454" />
+            <path d="M14 26c4-4 8-7.5 12-10" stroke="#1F7A4C" stroke-width="2.4" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">NutriBite</span>
+          <span class="brand-sub">Eat Clean, Live Healthy</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#nutrition" class="nav-link">Nutrition</a>
+        <a href="#offers" class="nav-link">Offers</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggleBtn" class="icon-btn theme-toggle-btn" aria-label="Toggle dark mode" title="Switch Dark / Light Mode" aria-pressed="false">
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button id="quickSearchBtn" class="icon-btn" aria-label="Search menu" title="Search Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button id="openWishlistBtn" class="icon-btn badge-btn" aria-label="Open wishlist" title="Saved Favorites">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span id="wishlistBadge" class="count-badge">0</span>
+        </button>
+
+        <button id="openCartBtn" class="cart-trigger" aria-label="Open shopping cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-trigger-label">Cart</span>
+          <span id="cartBadge" class="cart-count-pill">0</span>
+        </button>
+
+        <button id="mobileMenuBtn" class="icon-btn mobile-toggle" aria-label="Open mobile menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileNav" class="mobile-nav" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#categories" class="mobile-link">Categories</a>
+        <a href="#menu" class="mobile-link">Healthy Menu</a>
+        <a href="#nutrition" class="mobile-link">Nutrition & Lifestyle</a>
+        <a href="#offers" class="mobile-link">Special Offers</a>
+        <a href="#about" class="mobile-link">About Us</a>
+        <a href="#reviews" class="mobile-link">Customer Reviews</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="#menu" class="btn btn-primary mobile-cta">Order Healthy Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+      </div>
+
+      <!-- Floating Animated Food & Botanical Elements -->
+      <div class="floating-elements" aria-hidden="true">
+        <div class="float-item float-1" title="Fresh Avocado">🥑</div>
+        <div class="float-item float-2" title="Crisp Broccoli">🥦</div>
+        <div class="float-item float-3" title="Sweet Strawberries">🍓</div>
+        <div class="float-item float-4" title="Fresh Lemon">🍋</div>
+        <div class="float-item float-5" title="Organic Greens">🥬</div>
+        <div class="float-item float-6" title="Juicy Tomatoes">🍅</div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>100% Organic • Nutritionist Approved • Fresh Daily</span>
+          </div>
+          <h1 class="hero-title">
+            Eat Healthy,<br />
+            <span class="text-gradient">Stay Happy!</span>
+          </h1>
+          <p class="hero-subtitle">
+            Fresh, Delicious &amp; Nutritious Meals Made Just for You. Chef-crafted protein bowls, crisp organic salads, and cold-pressed juices delivered straight to your doorstep.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary btn-lg">
+              <span>Explore Our Menu</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button id="heroOrderNowBtn" class="btn btn-secondary btn-lg">
+              <span>Order Now</span>
+            </button>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-stat">
+              <strong>15k+</strong>
+              <span>Happy Customers</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-stat">
+              <strong>20+</strong>
+              <span>Fresh Meals Daily</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-stat">
+              <strong>4.9 ★</strong>
+              <span>Customer Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-image-frame">
+            <img
+              src="assets/images/hero-bowl.jpg"
+              alt="NutriBite Signature Healthy Power Bowl with grilled herb chicken, avocado, quinoa and fresh greens"
+              class="hero-bowl-img"
+              width="600"
+              height="600"
+            />
+
+            <!-- Floating Nutrition Info Glass Cards -->
+            <div class="hero-float-card card-top-left">
+              <span class="float-card-icon">🔥</span>
+              <div>
+                <strong>420 kcal</strong>
+                <span>Balanced Energy</span>
+              </div>
+            </div>
+
+            <div class="hero-float-card card-bottom-right">
+              <span class="float-card-icon">💪</span>
+              <div>
+                <strong>38g Protein</strong>
+                <span>Clean Lean Fuel</span>
+              </div>
+            </div>
+
+            <div class="hero-float-card card-top-right">
+              <span class="float-card-icon">🌿</span>
+              <div>
+                <strong>Zero Refined Sugar</strong>
+                <span>100% Natural</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Daily Healthy Eating Tip Strip -->
+      <div class="container">
+        <div class="daily-tip-bar reveal">
+          <div class="daily-tip-badge">
+            <span>💡 Daily Healthy Tip</span>
+          </div>
+          <p id="dailyTipText" class="daily-tip-text">
+            Start your morning with high-fiber oats or protein-rich eggs to stabilize blood sugar and curb cravings all day.
+          </p>
+          <button id="nextTipBtn" class="tip-next-btn" aria-label="Next healthy eating tip">
+            Next Tip →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HEALTHY FOOD OF THE DAY + FEATURED / POPULAR SPOTLIGHT -->
+    <section id="featured" class="section section-cream">
+      <div class="container">
+        <div class="spotlight-grid">
+          <!-- Healthy Food of the Day -->
+          <div id="dishOfTheDayCard" class="dotd-card reveal">
+            <!-- Populated dynamically from JS -->
+          </div>
+
+          <!-- Popular & Featured Mini Showcase -->
+          <div class="featured-side reveal">
+            <div class="featured-side-header">
+              <div>
+                <span class="section-tag">Curated Picks</span>
+                <h2 class="section-title-sm">Popular &amp; Featured Meals</h2>
+              </div>
+              <div class="segmented-tabs" role="tablist" aria-label="Featured meal collections">
+                <button class="seg-tab active" data-tab="popular" role="tab" aria-selected="true">Popular</button>
+                <button class="seg-tab" data-tab="featured" role="tab" aria-selected="false">Featured</button>
+                <button class="seg-tab" data-tab="high-protein" role="tab" aria-selected="false">High Protein</button>
+              </div>
+            </div>
+            <div id="featuredMiniGrid" class="featured-mini-grid">
+              <!-- Populated dynamically from JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FOOD CATEGORIES (10 CATEGORIES) -->
+    <section id="categories" class="section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-tag">Browse By Craving</span>
+          <h2 class="section-title">Explore Healthy Categories</h2>
+          <p class="section-desc">
+            From energizing breakfasts to high-protein bowls and cold-pressed detox juices — pick a category to filter our fresh daily menu.
+          </p>
+        </div>
+
+        <div id="categoriesGrid" class="categories-grid">
+          <!-- 10 Category Cards rendered dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HEALTHY FOOD MENU (20 REALISTIC PRODUCTS) -->
+    <section id="menu" class="section section-cream">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-tag">Fresh Kitchen Menu</span>
+          <h2 class="section-title">Nourishing Meals, Crafted Daily</h2>
+          <p class="section-desc">
+            Every dish includes transparent calorie and protein counts, made to order with farm-fresh produce and priced transparently in PKR.
+          </p>
+        </div>
+
+        <!-- Menu Search, Filter & Sort Toolbar -->
+        <div class="menu-toolbar reveal">
+          <div class="search-box">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="menuSearchInput"
+              placeholder="Search healthy meals, ingredients, or bowls..."
+              aria-label="Search healthy meals"
+            />
+            <button id="clearSearchBtn" class="clear-search-btn hidden" aria-label="Clear search">✕</button>
+          </div>
+
+          <div class="toolbar-controls">
+            <div class="select-wrap">
+              <label for="menuSortSelect" class="sr-only">Sort meals</label>
+              <select id="menuSortSelect" aria-label="Sort meals">
+                <option value="featured">Sort: Recommended</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="calories-asc">Lowest Calories</option>
+                <option value="protein-desc">Highest Protein</option>
+                <option value="rating-desc">Top Rated</option>
+              </select>
+            </div>
+            <button id="wishlistFilterBtn" class="filter-toggle-btn" aria-pressed="false">
+              <span>♥ Saved Only</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="categoryFilterPills" class="category-pills reveal" role="tablist" aria-label="Filter menu by category">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <div class="menu-results-meta">
+          <p id="menuResultCount">Showing 20 healthy meals</p>
+          <button id="resetFiltersBtn" class="link-btn hidden">Reset all filters</button>
+        </div>
+
+        <!-- 20-Item Menu Grid -->
+        <div id="menuGrid" class="menu-grid">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="menuEmptyState" class="empty-state hidden">
+          <div class="empty-icon">🥗</div>
+          <h3>No meals match your search</h3>
+          <p>Try clearing your search or choosing another healthy category.</p>
+          <button id="emptyResetBtn" class="btn btn-primary">Show All 20 Meals</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. NUTRITION & HEALTHY LIFESTYLE SECTION -->
+    <section id="nutrition" class="section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-tag">Science-Backed Wellness</span>
+          <h2 class="section-title">Nutrition &amp; Healthy Lifestyle</h2>
+          <p class="section-desc">
+            Eating clean is more than a trend — it fuels your energy, sharpens focus, and supports long-term vitality.
+          </p>
+        </div>
+
+        <div class="nutrition-grid">
+          <article class="nutrition-card reveal">
+            <div class="nutrition-icon icon-green">🌿</div>
+            <h3>Benefits of Healthy Eating</h3>
+            <p>Whole, nutrient-dense meals stabilize daily energy, strengthen immunity, improve mood, and lower long-term health risks.</p>
+            <span class="nutrition-pill">Sustained Vitality</span>
+          </article>
+
+          <article class="nutrition-card reveal">
+            <div class="nutrition-icon icon-yellow">💪</div>
+            <h3>Importance of Protein</h3>
+            <p>Clean lean protein repairs muscles, boosts metabolism, and keeps you feeling satisfied longer without energy crashes.</p>
+            <span class="nutrition-pill">25g–45g Per Bowl</span>
+          </article>
+
+          <article class="nutrition-card reveal">
+            <div class="nutrition-icon icon-green">🥦</div>
+            <h3>Fresh Fruits &amp; Vegetables</h3>
+            <p>Packed with antioxidants, vitamins, and dietary fiber, colorful produce supports glowing skin, gut health, and cellular recovery.</p>
+            <span class="nutrition-pill">Farm-to-Bowl Daily</span>
+          </article>
+
+          <article class="nutrition-card reveal">
+            <div class="nutrition-icon icon-yellow">🔥</div>
+            <h3>Low-Calorie Food Options</h3>
+            <p>Smartly portioned dishes under 400 kcal let you enjoy rich flavors while effortlessly staying aligned with your calorie goals.</p>
+            <span class="nutrition-pill">Under 400 kcal Choices</span>
+          </article>
+
+          <article class="nutrition-card reveal">
+            <div class="nutrition-icon icon-green">⚖️</div>
+            <h3>Balanced Diet</h3>
+            <p>Every NutriBite meal balances complex carbohydrates, lean protein, and heart-healthy fats like avocado, olive oil, and nuts.</p>
+            <span class="nutrition-pill">Macro-Balanced</span>
+          </article>
+
+          <article class="nutrition-card reveal">
+            <div class="nutrition-icon icon-yellow">☀️</div>
+            <h3>Healthy Lifestyle Tips</h3>
+            <p>Pair mindful eating with 8+ glasses of water, 30 minutes of daily movement, and quality sleep for transformative wellbeing.</p>
+            <span class="nutrition-pill">Holistic Habits</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SPECIAL OFFERS SECTION -->
+    <section id="offers" class="section section-offers">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-tag">Hina value food</span>
+          <h2 class="section-title">Special Healthy Offers &amp; Meal Plans</h2>
+          <p class="section-desc">
+            Save big on nutritionist-curated combos and weekly meal packages designed to make clean eating effortless.
+          </p>
+        </div>
+
+        <div id="offersGrid" class="offers-grid">
+          <!-- 5 Special Offers rendered dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ABOUT US SECTION -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-img-wrap">
+            <img
+              src="assets/images/about-prep.jpg"
+              alt="Fresh organic vegetables, herbs, and healthy ingredients being prepared in NutriBite kitchen"
+              loading="lazy"
+            />
+            <div class="about-badge-card">
+              <span class="about-badge-num">100%</span>
+              <span class="about-badge-label">Freshly Prepared<br />Never Frozen</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-tag">About NutriBite</span>
+          <h2 class="section-title">Your Health Is Our Priority</h2>
+          <p class="about-lead">
+            At <strong>NutriBite</strong>, we believe eating healthy should never feel like a compromise. Every meal is crafted fresh from scratch using locally sourced organic produce, lean proteins, whole grains, and house-made dressings.
+          </p>
+          <p class="about-body">
+            Our culinary chefs collaborate directly with certified nutritionists so you get restaurant-grade flavor with transparent calories and macros in every single bite — whether you're powering through a workday, training at the gym, or embracing a balanced family lifestyle.
+          </p>
+
+          <ul class="about-highlights">
+            <li><span>✓</span> Farm-fresh vegetables harvested and delivered every morning</li>
+            <li><span>✓</span> Zero artificial preservatives, trans fats, or refined sugars</li>
+            <li><span>✓</span> Eco-friendly, biodegradable packaging that keeps food crisp</li>
+          </ul>
+
+          <div class="stats-grid">
+            <div class="stat-box">
+              <strong class="stat-num" data-target="15000" data-suffix="+">0</strong>
+              <span>Happy Customers</span>
+            </div>
+            <div class="stat-box">
+              <strong class="stat-num" data-target="100" data-suffix="%">0</strong>
+              <span>Natural Ingredients</span>
+            </div>
+            <div class="stat-box">
+              <strong class="stat-num" data-target="20" data-suffix="+">0</strong>
+              <span>Healthy Menu Items</span>
+            </div>
+            <div class="stat-box">
+              <strong class="stat-num" data-target="30" data-suffix=" min">0</strong>
+              <span>Avg. Fresh Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CUSTOMER REVIEWS SLIDER -->
+    <section id="reviews" class="section section-cream">
+      <div class="container">
+        <div class="reviews-header reveal">
+          <div>
+            <span class="section-tag">Loved By Our Community</span>
+            <h2 class="section-title">What Our Customers Say</h2>
+          </div>
+          <div class="slider-controls">
+            <button id="prevReviewBtn" class="slider-btn" aria-label="Previous reviews">←</button>
+            <button id="nextReviewBtn" class="slider-btn" aria-label="Next reviews">→</button>
+          </div>
+        </div>
+
+        <div class="reviews-slider-viewport reveal">
+          <div id="reviewsTrack" class="reviews-track">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+
+        <div id="reviewsDots" class="slider-dots" role="tablist" aria-label="Review slider pages">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">We’d Love To Hear From You</h2>
+          <p class="section-desc">
+            Questions about custom meal plans, corporate catering, or dietary preferences? Reach out anytime.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="info-card">
+              <span class="info-icon">📍</span>
+              <div>
+                <h3>Visit Our Kitchen</h3>
+                <p>42-B Main Boulevard, Gulberg III, Lahore, Pakistan</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span class="info-icon">⏰</span>
+              <div>
+                <h3>Working Hours</h3>
+                <p>Monday – Sunday: 7:00 AM – 11:00 PM</p>
+                <p class="muted-sm">Same-day express delivery across the city</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span class="info-icon">📞</span>
+              <div>
+                <h3>Direct Support</h3>
+                <p>+92 300 123 4567 • hello@nutribite.pk</p>
+              </div>
+            </div>
+
+            <a
+              href="https://wa.me/923001234567?text=Hi%20NutriBite!%20I%20would%20like%20to%20order%20healthy%20meals."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp"
+            >
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.96.56 3.79 1.54 5.33L2 22l4.82-1.5A9.97 9.97 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2zm5.82 14.12c-.24.68-1.42 1.3-1.96 1.38-.5.08-1.14.11-1.84-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
+              </svg>
+              <span>Chat With Us on WhatsApp</span>
+            </a>
+          </div>
+
+          <form id="contactForm" class="contact-form reveal" novalidate>
+            <h3>Send Us a Message</h3>
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" name="name" placeholder="e.g., Ayesha Khan" required />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="4" placeholder="Tell us about your meal plan goals, dietary preferences, or inquiry..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+            <p id="contactFormStatus" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <!-- Newsletter Banner -->
+      <div class="newsletter-box reveal">
+        <div>
+          <h3>Join the NutriBite Wellness Club</h3>
+          <p>Get weekly healthy recipes, nutrition tips, and exclusive 15% off member offers.</p>
+        </div>
+        <form id="newsletterForm" class="newsletter-form">
+          <label for="newsletterEmail" class="sr-only">Email address</label>
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn-yellow">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#home" class="brand footer-brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="40" height="40" rx="12" fill="#27965D" />
+                <path d="M29 11C19 11 11 18 11 29c11 0 18-8 18-18z" fill="#F7D454" />
+                <path d="M14 26c4-4 8-7.5 12-10" stroke="#14261C" stroke-width="2.4" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">NutriBite</span>
+              <span class="brand-sub">Eat Clean, Live Healthy</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Premium healthy food restaurant &amp; delivery kitchen serving fresh, macro-balanced meals prepared daily with 100% real ingredients.
+          </p>
+          <div class="social-links" aria-label="Social Media">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X Twitter" class="social-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Food Categories</a></li>
+            <li><a href="#menu">Full Menu</a></li>
+            <li><a href="#offers">Special Offers</a></li>
+            <li><a href="#about">About NutriBite</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Popular Categories</h4>
+          <ul class="footer-links">
+            <li><a href="#menu" data-footer-cat="Protein Bowls">Protein Bowls</a></li>
+            <li><a href="#menu" data-footer-cat="Fresh Salads">Fresh Salads</a></li>
+            <li><a href="#menu" data-footer-cat="Healthy Breakfast">Healthy Breakfast</a></li>
+            <li><a href="#menu" data-footer-cat="Smoothies">Fresh Smoothies</a></li>
+            <li><a href="#menu" data-footer-cat="Vegan Food">Vegan Food</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact &amp; Hours</h4>
+          <ul class="footer-links footer-contact-list">
+            <li>42-B Main Blvd, Gulberg III, Lahore</li>
+            <li>+92 300 123 4567</li>
+            <li>hello@nutribite.pk</li>
+            <li>Open Daily: 7:00 AM – 11:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <strong>NutriBite</strong> – Eat Clean, Live Healthy. All rights reserved.</p>
+        <p>Crafted with fresh greens &amp; care.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SHOPPING CART DRAWER -->
+  <div id="drawerBackdrop" class="backdrop hidden" aria-hidden="true"></div>
+
+  <aside id="cartDrawer" class="drawer" aria-label="Shopping Cart" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <h2>Your Healthy Cart</h2>
+        <span id="cartDrawerSubtitle" class="drawer-sub">0 items selected</span>
+      </div>
+      <button id="closeCartBtn" class="icon-btn" aria-label="Close shopping cart">✕</button>
+    </div>
+
+    <div class="free-delivery-bar" id="freeDeliveryBar">
+      <p id="freeDeliveryText">Add <strong>PKR 2,500</strong> more for FREE delivery!</p>
+      <div class="progress-track">
+        <div id="freeDeliveryFill" class="progress-fill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div id="cartItemsContainer" class="drawer-body">
+      <!-- Cart items rendered dynamically -->
+    </div>
+
+    <div class="drawer-footer">
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="Promo code (try NUTRI10)" aria-label="Promo code" />
+        <button id="applyPromoBtn" class="btn btn-secondary btn-sm">Apply</button>
+      </div>
+      <p id="promoFeedback" class="promo-feedback"></p>
+
+      <div class="summary-rows">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">PKR 0</span>
+        </div>
+        <div class="summary-row hidden" id="discountRow">
+          <span>Discount (NUTRI10)</span>
+          <span id="cartDiscount" class="text-green">-PKR 0</span>
+        </div>
+        <div class="summary-row">
+          <span>Delivery Fee</span>
+          <span id="cartDelivery">PKR 150</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Total</span>
+          <span id="cartTotal">PKR 0</span>
+        </div>
+      </div>
+
+      <button id="checkoutBtn" class="btn btn-primary btn-full" disabled>
+        Proceed to Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- WISHLIST DRAWER -->
+  <aside id="wishlistDrawer" class="drawer" aria-label="Saved Favorites" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <h2>Saved Favorites</h2>
+        <span id="wishlistDrawerSubtitle" class="drawer-sub">0 meals saved</span>
+      </div>
+      <button id="closeWishlistBtn" class="icon-btn" aria-label="Close wishlist">✕</button>
+    </div>
+    <div id="wishlistItemsContainer" class="drawer-body">
+      <!-- Wishlist items rendered dynamically -->
+    </div>
+  </aside>
+
+  <!-- PRODUCT DETAILS MODAL -->
+  <div id="productModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card modal-product">
+      <button id="closeProductModalBtn" class="modal-close" aria-label="Close details">✕</button>
+      <div id="productModalContent">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div id="checkoutModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-card modal-checkout">
+      <button id="closeCheckoutModalBtn" class="modal-close" aria-label="Close checkout">✕</button>
+      <div id="checkoutFormView">
+        <span class="section-tag">Fast Fresh Delivery</span>
+        <h2 id="checkoutTitle" class="modal-heading">Complete Your Order</h2>
+        <form id="checkoutForm" class="checkout-form">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="checkoutName">Full Name</label>
+              <input type="text" id="checkoutName" required placeholder="Your full name" />
+            </div>
+            <div class="form-group">
+              <label for="checkoutPhone">Phone Number</label>
+              <input type="tel" id="checkoutPhone" required placeholder="03XX-XXXXXXX" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="checkoutAddress">Delivery Address</label>
+            <input type="text" id="checkoutAddress" required placeholder="House, Street, Area, City" />
+          </div>
+          <div class="form-group">
+            <label>Payment Method</label>
+            <div class="payment-options">
+              <label class="payment-option">
+                <input type="radio" name="payment" value="Cash on Delivery" checked />
+                <span>💵 Cash on Delivery</span>
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="Credit / Debit Card" />
+                <span>💳 Card</span>
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="JazzCash / EasyPaisa" />
+                <span>📱 JazzCash / EasyPaisa</span>
+              </label>
+            </div>
+          </div>
+          <div class="checkout-summary-box">
+            <div class="summary-row">
+              <span>Order Items</span>
+              <span id="checkoutItemCount">0 items</span>
+            </div>
+            <div class="summary-row total-row">
+              <span>Total Payable</span>
+              <span id="checkoutTotalAmount">PKR 0</span>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full btn-lg">Place Order Now</button>
+        </form>
+      </div>
+
+      <div id="checkoutSuccessView" class="checkout-success hidden">
+        <div class="success-check">✓</div>
+        <h2>Order Confirmed!</h2>
+        <p id="orderConfirmMessage">Thank you! Your fresh NutriBite meal is being prepared.</p>
+        <div class="order-id-pill" id="orderIdDisplay">Order #NB-2026</div>
+        <button id="continueShoppingBtn" class="btn btn-primary">Back to Menu</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Scroll back to top" title="Back to top">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

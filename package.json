@@ -1,0 +1,10 @@
+{
+  "name": "nutribite",
+  "version": "1.0.0",
+  "description": "NutriBite – Eat Clean, Live Healthy static restaurant website",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes http-server . -p 4173 -c-1",
+    "dev": "npx --yes http-server . -p 4173 -c-1 -o"
+  }
+}
